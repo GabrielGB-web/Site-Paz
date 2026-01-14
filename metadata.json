@@ -1,0 +1,8 @@
+{
+  "name": "PAZ CITY",
+  "description": "O portal oficial da PAZ CITY, sua melhor experiência em GTA RP. Encontre regras, cupons, novidades e informações essenciais para sua jornada no servidor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
